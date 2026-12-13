@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import { CartClient } from "@/components/cart/CartClient";
+
+export const metadata: Metadata = {
+  title: "Bag",
+};
+
+export default function CartPage() {
+  return <CartClient />;
+}

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F6F3EE;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFEBE4;
+
+  --color-ink: #1E1D1B;
+  --color-ink-muted: #5E5A54;
+  --color-ink-subtle: #8C877F;
+
+  --color-sage: #6F7F63;
+  --color-sage-hover: #5D6B52;
+  --color-sage-soft: #E3E8DC;
+
+  --color-line: #E2DDD4;
+  --color-line-strong: #CFC8BC;
+
+  --color-danger: #A4442F;
+  --color-warning: #9A6B1F;
+  --color-success: #6F7F63;
+
+  --radius-control: 4px;
+  --radius-card: 8px;
+
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-sage-soft);
+    color: var(--color-ink);
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal editorial rails while keeping scrollability */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
